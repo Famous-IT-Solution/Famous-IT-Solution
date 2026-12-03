@@ -257,13 +257,13 @@ function streak(st) {
     <text x="600" y="188" text-anchor="middle" font-size="13" fill="${C.muted}">${esc(range(st.cur))}</text>
   </g>
   <line x1="800" y1="40" x2="800" y2="170" stroke="${C.line}"/>
-  ${col(1000, `${st.longest.len} days`, 'Longest Streak', range(st.longest), C.cyan, 0.3)}
+  ${col(1000, `${st.longest.len} day${st.longest.len === 1 ? "" : "s"}`, 'Longest Streak', range(st.longest), C.cyan, 0.3)}
 ${f.close}`;
   const defs = f.defs + glowFilter('skg') + `<linearGradient id="skr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.orange}"/><stop offset="1" stop-color="${C.amber}"/></linearGradient>`;
   return svgDoc({
     w: W, h: H, defs, body, css: `text{font-family:${FONT}}`,
     title: 'Contribution streaks',
-    desc: `${st.total} total contributions; current streak ${st.cur.len} days; longest streak ${st.longest.len} days.`,
+    desc: `${st.total} total contributions; current streak ${st.cur.len} day(s); longest streak ${st.longest.len} day(s).`,
   });
 }
 
