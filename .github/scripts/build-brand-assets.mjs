@@ -30,30 +30,14 @@ const write = (name, content) => {
   console.log(`✓ ${OUT}/${name}  (${(content.length / 1024).toFixed(1)} KB)`);
 };
 
-// The layered "F" mark, drawn after the Famous IT logo (blue / orange / light stripes + pixels).
-function fMark(id) {
-  const px = [
-    [196, 60, 10, C.sky], [216, 78, 7, C.royal], [190, 102, 12, C.orange], [212, 118, 9, C.amber],
-    [232, 100, 6, C.cyan], [186, 152, 11, '#F97316'], [208, 164, 8, '#EF4444'], [228, 146, 7, '#22C55E'],
-    [200, 186, 9, C.orange], [178, 200, 7, '#A855F7'],
-  ];
-  return `
-  <path d="M10 220 V80 Q10 10 80 10 H215 L200 52 H86 Q52 52 52 86 V220 Z" fill="url(#${id}B)"/>
-  <path d="M64 220 V126 Q64 92 98 92 H182 L168 132 H112 Q104 132 104 140 V220 Z" fill="url(#${id}O)"/>
-  <path d="M116 220 V170 Q116 150 136 150 H152 L126 220 Z" fill="url(#${id}L)"/>
-  ${px
-    .map(
-      ([x, y, s, c], i) =>
-        `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="1.5" fill="${c}"><animate attributeName="opacity" values="1;.35;1" dur="${2.4 + (i % 4) * 0.7}s" begin="${(i * 0.37).toFixed(2)}s" repeatCount="indefinite"/></rect>`,
-    )
-    .join('\n  ')}`;
-}
+// The original Famous IT logo icon (the "F" + pixels), cut from assets/brand/famous-it-logo.jpeg
+// with only the outer white background removed. 343 × 316 px.
+const LOGO_ICON = { file: `${OUT}/brand/famous-it-icon.webp`, w: 343, h: 316 };
 
-function fMarkDefs(id) {
-  return `
-    <linearGradient id="${id}B" x1="0" y1="0" x2="1" y2=".4"><stop offset="0" stop-color="${C.royal}"/><stop offset=".6" stop-color="${C.blue}"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient>
-    <linearGradient id="${id}O" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="#EA580C"/><stop offset="1" stop-color="${C.amber}"/></linearGradient>
-    <linearGradient id="${id}L" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0F2FE"/><stop offset="1" stop-color="#93C5FD"/></linearGradient>`;
+function logoIcon(cx, cy, width) {
+  const b64 = readFileSync(LOGO_ICON.file).toString('base64');
+  const w = width, h = r2((width * LOGO_ICON.h) / LOGO_ICON.w);
+  return `<image x="${r2(cx - w / 2)}" y="${r2(cy - h / 2)}" width="${w}" height="${h}" href="data:image/webp;base64,${b64}"/>`;
 }
 
 // ─────────────────────────────── HERO ───────────────────────────────
@@ -108,13 +92,14 @@ function hero() {
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="760 0" dur="5s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.cyan}"/><stop offset="1" stop-color="${C.orange}"/></linearGradient>
-    <linearGradient id="sline" x1="0" x2="1"><stop offset="0" stop-color="${C.cyan}" stop-opacity="0"/><stop offset=".5" stop-color="${C.cyan}" stop-opacity=".5"/><stop offset="1" stop-color="${C.orange}" stop-opacity="0"/></linearGradient>
-    ${fMarkDefs('hm')}`;
+    <linearGradient id="sline" x1="0" x2="1"><stop offset="0" stop-color="${C.cyan}" stop-opacity="0"/><stop offset=".5" stop-color="${C.cyan}" stop-opacity=".5"/><stop offset="1" stop-color="${C.orange}" stop-opacity="0"/></linearGradient>`;
 
   const css = `
     text{font-family:${FONT}}
     .pop{animation:pop 1.1s cubic-bezier(.2,.9,.3,1.25) both;transform-origin:${cx}px ${cy}px}
     @keyframes pop{from{opacity:0;transform:scale(.55) rotate(-8deg)}to{opacity:1;transform:none}}
+    .bob{animation:bob 6s ease-in-out infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
     .pulse{animation:pulse 2s ease-out infinite;transform-origin:48px 436px}
     @keyframes pulse{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(3)}}`;
 
@@ -143,7 +128,7 @@ function hero() {
     <circle cx="${cx - 176}" cy="${cy}" r="4" fill="${C.orange}"><animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="14s" repeatCount="indefinite"/></circle>
   </g>
   ${stream}
-  <g class="pop"><g transform="translate(${cx - 112} ${cy - 115})">${fMark('hm')}</g></g>
+  <g class="pop"><g class="bob">${logoIcon(cx, cy, 256)}</g></g>
 
   <!-- wordmark -->
   <rect x="412" y="96" width="4" height="196" rx="2" fill="url(#bar)" class="fi" style="animation-delay:.2s"/>
