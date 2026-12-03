@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+<title id="title">Let’s build something famous together</title>
+<desc id="desc">Contact Famous IT Solutions: famousit-solutions.com, hello@famousit-solutions.com, +880 1759-560183</desc>
+<style>
+  .fu{animation:fu .9s cubic-bezier(.2,.8,.2,1) both}
+  .fi{animation:fi 1s ease both}
+  @keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes fi{from{opacity:0}to{opacity:1}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}</style>
+<defs>
+    <linearGradient id="fw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1628"/><stop offset="1" stop-color="#050A14"/></linearGradient>
+    <linearGradient id="ft" x1="0" x2="1"><stop offset="0" stop-color="#00D4FF"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#FFB020"/></linearGradient></defs>
+
+  <path d="M0 70 Q150 48 300 70 T600 70 Q750 48 900 70 T1200 70 Q1350 48 1500 70 T1800 70 Q1950 48 2100 70 T2400 70 V230 H0 Z" fill="#00D4FF" fill-opacity="0.25">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="11s" repeatCount="indefinite"/></path>
+  <path d="M0 84 Q150 66 300 84 T600 84 Q750 66 900 84 T1200 84 Q1350 66 1500 84 T1800 84 Q1950 66 2100 84 T2400 84 V230 H0 Z" fill="#2563EB" fill-opacity="0.45">
+    <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="8s" repeatCount="indefinite"/></path>
+  <path d="M0 100 Q150 86 300 100 T600 100 Q750 86 900 100 T1200 100 Q1350 86 1500 100 T1800 100 Q1950 86 2100 100 T2400 100 V230 H0 Z" fill="url(#fw)" fill-opacity="1">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="13s" repeatCount="indefinite"/></path>
+  <rect x="0" y="120" width="1200" height="110" fill="#050A14"/>
+  <text x="600" y="160" text-anchor="middle" font-size="28" font-weight="800" fill="url(#ft)">Let&apos;s build something famous together.</text>
+  <text x="600" y="194" text-anchor="middle" font-size="15" fill="#94A3B8">famousit-solutions.com   ·   hello@famousit-solutions.com   ·   +880 1759-560183</text>
+  <text x="600" y="218" text-anchor="middle" font-size="12" letter-spacing="3" fill="#5B6E8F">© FAMOUS IT SOLUTIONS · NETRAKONA, BANGLADESH</text>
+</svg>

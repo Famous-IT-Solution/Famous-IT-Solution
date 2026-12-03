@@ -1,0 +1,57 @@
+name: Profile cards
+
+# Builds the live GitHub cards (overview, languages, streak, activity) and the
+# contribution snake in Famous IT brand colours, then publishes them to the
+# "output" branch. The README links to raw files on that branch.
+
+on:
+  schedule:
+    - cron: "17 */8 * * *" # three times a day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-cards.yml"
+      - ".github/scripts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build GitHub cards
+        run: node .github/scripts/build-profile-cards.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
+      - name: Build contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FF8A00&color_dots=#0D1F35,#0B4A6F,#0A78A8,#00A8E0,#00D4FF
+            dist/snake-light.svg?palette=github-light&color_snake=#FF8A00&color_dots=#EBEDF0,#B3ECFF,#5CD6FF,#14A9E6,#0B6FB8
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: refresh profile cards"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
