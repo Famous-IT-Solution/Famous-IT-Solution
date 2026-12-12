@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+<title id="title">GitHub overview for Famous-IT-Solution</title>
+<desc id="desc">Total stars earned: 0; Commits (last 12 months): 117; Pull requests: 0; Issues opened: 0; Public repositories: 22; Followers: 2; 340 contributions in total.</desc>
+<style>
+  .fu{animation:fu .9s cubic-bezier(.2,.8,.2,1) both}
+  .fi{animation:fi 1s ease both}
+  @keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes fi{from{opacity:0}to{opacity:1}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}</style>
+<defs>
+    <clipPath id="ov"><rect width="600" height="270" rx="18"/></clipPath>
+    <linearGradient id="ovBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050A14"/><stop offset=".6" stop-color="#0A1628"/><stop offset="1" stop-color="#0D1F35"/>
+    </linearGradient>
+    <linearGradient id="ovEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D4FF" stop-opacity="0"/><stop offset=".3" stop-color="#00D4FF"/>
+      <stop offset=".7" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF8A00" stop-opacity="0"/>
+    </linearGradient><filter id="ovg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="ovr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00D4FF"/><stop offset="1" stop-color="#FF8A00"/></linearGradient></defs>
+<g clip-path="url(#ov)"><rect width="600" height="270" fill="url(#ovBg)"/>
+  <text x="28" y="44" font-size="19" font-weight="700" fill="#E6EDF7" class="fu">GitHub Overview</text>
+  <text x="28" y="66" font-size="12.5" fill="#94A3B8" class="fu" style="animation-delay:.1s">@Famous-IT-Solution · building since 2025</text>
+  <g class="fu" style="animation-delay:0.15s">
+    <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" transform="translate(28 86) scale(0.72)" fill="none" stroke="#FFB020" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="100" font-size="14.5" fill="#CBD5E1">Total stars earned</text>
+    <text x="372" y="100" font-size="15" font-weight="700" text-anchor="end" fill="#fff">0</text>
+  </g>
+  <g class="fu" style="animation-delay:0.23s">
+    <path d="M12 8a4 4 0 1 1 0 8a4 4 0 1 1 0-8zM2 12h6M16 12h6" transform="translate(28 114) scale(0.72)" fill="none" stroke="#00D4FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="128" font-size="14.5" fill="#CBD5E1">Commits (last 12 months)</text>
+    <text x="372" y="128" font-size="15" font-weight="700" text-anchor="end" fill="#fff">117</text>
+  </g>
+  <g class="fu" style="animation-delay:0.31s">
+    <path d="M6 3a2.5 2.5 0 1 1 0 5a2.5 2.5 0 1 1 0-5zM6 8v13M18 16a2.5 2.5 0 1 1 0 5a2.5 2.5 0 1 1 0-5zM18 16V9a3 3 0 0 0-3-3h-4M13 3.5L10.5 6L13 8.5" transform="translate(28 142) scale(0.72)" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="156" font-size="14.5" fill="#CBD5E1">Pull requests</text>
+    <text x="372" y="156" font-size="15" font-weight="700" text-anchor="end" fill="#fff">0</text>
+  </g>
+  <g class="fu" style="animation-delay:0.39s">
+    <path d="M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18zM12 11a1 1 0 1 1 0 2a1 1 0 1 1 0-2z" transform="translate(28 170) scale(0.72)" fill="none" stroke="#FF8A00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="184" font-size="14.5" fill="#CBD5E1">Issues opened</text>
+    <text x="372" y="184" font-size="15" font-weight="700" text-anchor="end" fill="#fff">0</text>
+  </g>
+  <g class="fu" style="animation-delay:0.47s">
+    <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5zM5 20.5A2.5 2.5 0 0 0 7.5 23H19v-5" transform="translate(28 198) scale(0.72)" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="212" font-size="14.5" fill="#CBD5E1">Public repositories</text>
+    <text x="372" y="212" font-size="15" font-weight="700" text-anchor="end" fill="#fff">22</text>
+  </g>
+  <g class="fu" style="animation-delay:0.55s">
+    <path d="M9 4a4 4 0 1 1 0 8a4 4 0 1 1 0-8zM2 21c0-3.9 3.1-7 7-7s7 3.1 7 7M16 4.3a4 4 0 0 1 0 7.4M18 14.3c2.4.8 4 3.1 4 5.7" transform="translate(28 226) scale(0.72)" fill="none" stroke="#C9A24B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="240" font-size="14.5" fill="#CBD5E1">Followers</text>
+    <text x="372" y="240" font-size="15" font-weight="700" text-anchor="end" fill="#fff">2</text>
+  </g>
+  <line x1="398" y1="86" x2="398" y2="236" stroke="#1E2A45"/>
+  <circle cx="482" cy="152" r="58" fill="none" stroke="#1E2A45" stroke-width="9"/>
+  <circle cx="482" cy="152" r="58" fill="none" stroke="url(#ovr)" stroke-width="9" stroke-linecap="round" stroke-dasharray="364.42" stroke-dashoffset="234.73" transform="rotate(-90 482 152)" filter="url(#ovg)">
+    <animate attributeName="stroke-dashoffset" from="364.42" to="234.73" dur="1.6s" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1" fill="freeze"/>
+  </circle>
+  <text x="482" y="158" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">340</text>
+  <text x="482" y="178" text-anchor="middle" font-size="11.5" fill="#94A3B8">contributions</text>
+  <text x="482" y="236" text-anchor="middle" font-size="12" fill="#00D4FF">121 in the last year</text>
+<rect x="0" y="0" width="600" height="2" fill="url(#ovEdge)" opacity=".9"/></g>
+<rect x=".5" y=".5" width="599" height="269" rx="18" fill="none" stroke="#1E2A45"/>
+</svg>
