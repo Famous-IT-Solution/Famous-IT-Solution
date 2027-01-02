@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+<title id="title">Most used languages</title>
+<desc id="desc">JavaScript 92.9%, HTML 5.1%, CSS 1.8%, SCSS 0.2%</desc>
+<style>
+  .fu{animation:fu .9s cubic-bezier(.2,.8,.2,1) both}
+  .fi{animation:fi 1s ease both}
+  @keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes fi{from{opacity:0}to{opacity:1}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}</style>
+<defs>
+    <clipPath id="lg"><rect width="600" height="270" rx="18"/></clipPath>
+    <linearGradient id="lgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050A14"/><stop offset=".6" stop-color="#0A1628"/><stop offset="1" stop-color="#0D1F35"/>
+    </linearGradient>
+    <linearGradient id="lgEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D4FF" stop-opacity="0"/><stop offset=".3" stop-color="#00D4FF"/>
+      <stop offset=".7" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF8A00" stop-opacity="0"/>
+    </linearGradient><clipPath id="lgbar"><rect x="28" y="88" width="544" height="12" rx="6"/></clipPath></defs>
+<g clip-path="url(#lg)"><rect width="600" height="270" fill="url(#lgBg)"/>
+  <text x="28" y="44" font-size="19" font-weight="700" fill="#E6EDF7" class="fu">Most Used Languages</text>
+  <text x="28" y="66" font-size="12.5" fill="#94A3B8" class="fu" style="animation-delay:.1s">By code size across 22 public repositories</text>
+  <g clip-path="url(#lgbar)"><rect x="28" y="88" width="544" height="12" fill="#1E2A45"/><rect x="28" y="88" width="505.31" height="12" fill="#f1e05a"><animate attributeName="width" from="0" to="505.31" dur=".9s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/></rect><rect x="533.31" y="88" width="27.52" height="12" fill="#e34c26"><animate attributeName="width" from="0" to="27.52" dur=".9s" begin="0.28s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/></rect><rect x="560.83" y="88" width="10.06" height="12" fill="#663399"><animate attributeName="width" from="0" to="10.06" dur=".9s" begin="0.36s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/></rect><rect x="570.89" y="88" width="1.12" height="12" fill="#c6538c"><animate attributeName="width" from="0" to="1.12" dur=".9s" begin="0.44s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/></rect></g>
+  <g class="fu" style="animation-delay:0.30s">
+    <circle cx="34" cy="137" r="6" fill="#f1e05a"/>
+    <text x="48" y="142" font-size="14.5" fill="#CBD5E1">JavaScript</text>
+    <text x="280" y="142" text-anchor="end" font-size="14" font-weight="700" fill="#fff">92.9%</text>
+  </g>
+  <g class="fu" style="animation-delay:0.36s">
+    <circle cx="314" cy="137" r="6" fill="#e34c26"/>
+    <text x="328" y="142" font-size="14.5" fill="#CBD5E1">HTML</text>
+    <text x="560" y="142" text-anchor="end" font-size="14" font-weight="700" fill="#fff">5.1%</text>
+  </g>
+  <g class="fu" style="animation-delay:0.42s">
+    <circle cx="34" cy="169" r="6" fill="#663399"/>
+    <text x="48" y="174" font-size="14.5" fill="#CBD5E1">CSS</text>
+    <text x="280" y="174" text-anchor="end" font-size="14" font-weight="700" fill="#fff">1.8%</text>
+  </g>
+  <g class="fu" style="animation-delay:0.48s">
+    <circle cx="314" cy="169" r="6" fill="#c6538c"/>
+    <text x="328" y="174" font-size="14.5" fill="#CBD5E1">SCSS</text>
+    <text x="560" y="174" text-anchor="end" font-size="14" font-weight="700" fill="#fff">0.2%</text>
+  </g>
+<rect x="0" y="0" width="600" height="2" fill="url(#lgEdge)" opacity=".9"/></g>
+<rect x=".5" y=".5" width="599" height="269" rx="18" fill="none" stroke="#1E2A45"/>
+</svg>
